@@ -1,0 +1,1 @@
+My AI agent is fully autonomous — it only needs me to approve each tool call, read each plan, and hold its hand through every step.
